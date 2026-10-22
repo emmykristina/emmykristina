@@ -1,12 +1,6 @@
 <div align="center">
   <img src="https://github.com/emmykristina/emmykristina/blob/main/assets/banner_undertale.png?raw=true" alt="emmykristina" width="100%" />
 </div>
-
-<br />
-
-```
-* You are filled with DETERMINATION.
-```
 <br />
 
 ```
